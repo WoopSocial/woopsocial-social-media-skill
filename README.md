@@ -6,13 +6,16 @@ Publish, schedule, and manage social media posts across 7 platforms directly fro
 
 This skill teaches Claude the complete workflow for posting to social media through [WoopSocial](https://woopsocial.com):
 
-- **Post to any platform** — Facebook, Instagram, LinkedIn, X/Twitter, Pinterest, TikTok, YouTube
-- **Schedule content** — Set posts for future dates and times
-- **Build content calendars** — Create a week or month of content in one conversation
-- **Upload media** — Attach images and videos to posts automatically
-- **Cross-platform adaptation** — Automatically adjusts content per platform (character limits, tone, hashtags)
+- **Post to any platform** - Facebook, Instagram, LinkedIn, X/Twitter, Pinterest, TikTok, YouTube
+- **Schedule content** - Set posts for future dates and times
+- **Build content calendars** - Create a week or month of content in one conversation
+- **Upload media** - Attach images and videos to posts automatically
+- **Cross-platform adaptation** - Automatically adjusts content per platform (character limits, tone, hashtags)
+- **Source-aware approvals** - Treat research exports, screenshots, and analytics as source context, then validate the final post before publishing
 
 The skill handles all the orchestration: resolving project IDs, finding the right social accounts, validating posts before publishing, and managing media uploads. You just say what you want to post.
+
+If a user brings X/Twitter research from TweetClaw, OpenClaw, screenshots, or another tool, use it only as source context for the draft. WoopSocial still owns validation, scheduling, media uploads, webhooks, and publishing, and the user must approve drafts created from source material before they are posted.
 
 ## Prerequisites
 
@@ -20,7 +23,7 @@ You need a WoopSocial account with the MCP connected. Setup takes about 60 secon
 
 1. Sign up at [woopsocial.com](https://woopsocial.com)
 2. Connect your social media accounts in the dashboard
-3. Connect the WoopSocial MCP — [setup guide](https://woopsocial.com/social-media-mcp)
+3. Connect the WoopSocial MCP - [setup guide](https://woopsocial.com/social-media-mcp)
 
 ## Install
 
